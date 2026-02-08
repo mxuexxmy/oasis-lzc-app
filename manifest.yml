@@ -1,0 +1,22 @@
+lzc-sdk-version: "0.1"
+name: Oasis
+package: xyz.mxue.oasis
+version: 0.0.1
+description: Oasis 是一个简单的文件服务器/浏览器。它非常易于使用，具有文件下载、上传、共享、预览等基本功能，并且对移动浏览器有良好的支持。
+homepage: https://github.com/machengim/oasis
+author: machengim
+application:
+  subdomain: oasis
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://oasis.xyz.mxue.oasis.lzcapp:8000/
+services:
+  oasis:
+    image: registry.lazycat.cloud/mxuexxmy/machengim/oasis:38545d36a5329e9a
+    binds:
+      - /lzcapp/var/data:/opt/oasis/data
+      - /lzcapp/var/storage:/home/storage

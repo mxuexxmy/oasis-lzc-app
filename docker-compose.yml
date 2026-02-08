@@ -1,0 +1,9 @@
+services:
+  oasis:
+    image: machengim/oasis
+    container_name: oasis
+    ports:
+      - "5677:8000"
+    volumes:
+      - /volume1/docker/oasis:/opt/oasis/data
+      - /volume1/web:/home/storage

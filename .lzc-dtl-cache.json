@@ -1,0 +1,32 @@
+{
+  "name": "Oasis",
+  "package": "xyz.mxue.oasis",
+  "description": "Oasis 是一个简单的文件服务器/浏览器。它非常易于使用，具有文件下载、上传、共享、预览等基本功能，并且对移动浏览器有良好的支持。",
+  "homepage": "https://github.com/machengim/oasis",
+  "author": "machengim",
+  "app_features": [],
+  "subdomain": "oasis",
+  "version": "0.0.1",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "oasis_5677_8000": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_machengim_oasis": {
+    "originalImage": "machengim/oasis",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/machengim/oasis:38545d36a5329e9a",
+    "timestamp": "2025-03-08T11:06:36.931Z"
+  },
+  "oasis_volume_/opt/oasis/data_action": "emptyDir",
+  "oasis_volume_/opt/oasis/data_location": "app_data",
+  "oasis_volume_/home/storage_action": "emptyDir",
+  "oasis_volume_/home/storage_location": "app_data"
+}
